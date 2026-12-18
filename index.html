@@ -1,0 +1,762 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quality Air HVAC, Electric &amp; Insulation | Myrtle Beach, SC</title>
+<meta name="description" content="Heating, air conditioning, electrical and insulation for homes and businesses across Myrtle Beach and the Grand Strand. Answering 24/7. Free estimates. (843) 333-8166.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#15206A; --navy-2:#0D1550; --ink:#0F1733; --blue:#1C9AD6; --blue-2:#0E7FB8; --ice:#EAF6FD; --ice-2:#D6EEFB;
+  --red:#C8202F; --red-2:#A51824; --amber:#F2A52B; --text:#2A3350; --muted:#5D6785; --line:#DDE5F0; --bg:#F6F9FC; --white:#fff;
+  --r:18px; --shadow:0 14px 40px -18px rgba(13,21,80,.35); --shadow-sm:0 6px 18px -10px rgba(13,21,80,.3);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--text);background:var(--white);line-height:1.6;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3,h4{font-family:Archivo,Inter,system-ui,sans-serif;color:var(--ink);line-height:1.1;letter-spacing:-.01em}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font:700 13px/1 Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--blue-2)}
+.eyebrow::before{content:"";width:22px;height:2px;background:currentColor;border-radius:2px}
+.sec{padding:96px 0}
+.sec-head{max-width:720px;margin-bottom:44px}
+.sec-head h2{font-size:clamp(30px,4vw,44px);font-weight:800;margin:14px 0 14px}
+.sec-head p{font-size:18px;color:var(--muted)}
+.center{text-align:center;margin-left:auto;margin-right:auto}
+.center .eyebrow::before{display:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font:700 16px/1 Inter,sans-serif;text-decoration:none;border-radius:999px;padding:17px 26px;border:2px solid transparent;cursor:pointer;transition:transform .15s,background .15s,box-shadow .15s;white-space:nowrap}
+.btn:hover{transform:translateY(-1px)}
+.btn svg{width:19px;height:19px;flex:none}
+.btn-red{background:var(--red);color:#fff;box-shadow:0 10px 24px -10px rgba(200,32,47,.7)}
+.btn-red:hover{background:var(--red-2)}
+.btn-blue{background:var(--blue);color:#fff}
+.btn-blue:hover{background:var(--blue-2)}
+.btn-ghost{border-color:var(--line);color:var(--ink);background:#fff}
+.btn-ghost:hover{border-color:var(--navy)}
+.btn-white{background:#fff;color:var(--navy)}
+
+/* top bar */
+.topbar{background:var(--navy-2);color:#cfd8ff;font-size:14px}
+.topbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-top:9px;padding-bottom:9px}
+.live{display:inline-flex;align-items:center;gap:9px;color:#fff;font-weight:600}
+.dot{width:9px;height:9px;border-radius:50%;background:#35D07F;box-shadow:0 0 0 0 rgba(53,208,127,.6);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 9px rgba(53,208,127,0)}100%{box-shadow:0 0 0 0 rgba(53,208,127,0)}}
+.topbar a{color:#fff;text-decoration:none;font-weight:600}
+.topbar .tb-right{display:flex;gap:22px;align-items:center}
+.show-sm{display:none}
+
+/* header */
+header.site{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header.site .wrap{display:flex;align-items:center;gap:28px;height:84px}
+.logo img{height:62px;width:auto}
+nav.main{display:flex;gap:26px;margin-left:auto}
+nav.main a{text-decoration:none;font-weight:600;font-size:15.5px;color:var(--ink);white-space:nowrap}
+nav.main a:hover{color:var(--blue-2)}
+nav.main .new{font:800 10px/1 Inter;letter-spacing:.06em;background:var(--amber);color:var(--ink);padding:3px 6px;border-radius:6px;margin-left:5px;vertical-align:2px}
+.h-call{display:flex;flex-direction:column;align-items:flex-end;text-decoration:none;line-height:1.15}
+.h-call small{font-size:12px;color:var(--muted);font-weight:600;text-transform:uppercase;letter-spacing:.08em}
+.h-call b{font:800 20px Archivo,sans-serif;color:var(--navy)}
+header.site .btn{padding:14px 22px;font-size:15px}
+
+/* hero */
+.hero{position:relative;background:radial-gradient(1200px 600px at 85% -10%,#D7EEFC 0,transparent 60%),linear-gradient(180deg,#F3F9FE 0,#fff 100%);overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center;padding-top:64px;padding-bottom:84px}
+.season{display:inline-flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 14px 7px 8px;font-size:14px;font-weight:600;color:var(--ink);box-shadow:var(--shadow-sm)}
+.season span{background:var(--navy);color:#fff;border-radius:999px;padding:4px 10px;font-size:12px;letter-spacing:.04em}
+.hero h1{font-size:clamp(38px,4.6vw,58px);font-weight:900;margin:22px 0 20px;letter-spacing:-.025em}
+.hero h1 em{font-style:normal;color:var(--blue-2)}
+.hero .lede{font-size:19px;color:var(--muted);max-width:560px}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin:32px 0 30px}
+.hero-cta .btn{font-size:17px;padding:19px 28px}
+.trust{display:grid;grid-template-columns:repeat(2,max-content);gap:14px 34px;justify-content:start}
+.trust div{display:flex;align-items:center;gap:9px;font-weight:600;font-size:14.5px;color:var(--ink)}
+.trust svg{width:20px;height:20px;color:var(--blue);flex:none}
+.hero-art{position:relative;height:560px}
+.hero-art .p1{position:absolute;right:0;top:0;width:72%;height:440px;object-fit:cover;border-radius:28px;box-shadow:var(--shadow)}
+.hero-art .p2{position:absolute;left:0;bottom:0;width:48%;height:300px;object-fit:cover;border-radius:24px;border:8px solid #fff;box-shadow:var(--shadow)}
+.quote-card{position:absolute;right:-6px;bottom:18px;width:300px;background:#fff;border-radius:18px;padding:18px 20px;box-shadow:var(--shadow);border:1px solid var(--line)}
+.stars{color:var(--amber);letter-spacing:2px;font-size:15px}
+.quote-card p{font-size:14.5px;color:var(--ink);margin:6px 0 10px;line-height:1.5}
+.quote-card small{color:var(--muted);font-weight:600}
+.badge-247{position:absolute;left:8%;top:44px;background:var(--red);color:#fff;border-radius:50%;width:118px;height:118px;display:grid;place-items:center;text-align:center;font:900 30px/1 Archivo;box-shadow:0 14px 30px -12px rgba(200,32,47,.8);transform:rotate(-8deg)}
+.badge-247 small{display:block;font:700 11px/1.25 Inter;letter-spacing:.08em;text-transform:uppercase;margin-top:5px}
+
+/* problem picker */
+.picker{background:var(--navy);color:#fff;position:relative;overflow:hidden}
+.picker::after{content:"";position:absolute;right:-180px;top:-180px;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(28,154,214,.35),transparent 70%)}
+.picker .wrap{position:relative;z-index:1;padding-top:72px;padding-bottom:72px}
+.picker h2{color:#fff;font-size:clamp(28px,3.6vw,40px);font-weight:800;margin:12px 0 8px}
+.picker .eyebrow{color:#8FD3F5}
+.picker p.sub{color:#C6CEF5;font-size:17px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:28px 0 26px}
+.chip{display:inline-flex;align-items:center;gap:9px;background:rgba(255,255,255,.08);border:1.5px solid rgba(255,255,255,.2);color:#fff;font:600 15.5px Inter;padding:12px 18px;border-radius:999px;cursor:pointer;transition:.15s}
+.chip:hover{background:rgba(255,255,255,.16)}
+.chip[aria-pressed="true"]{background:#fff;color:var(--navy);border-color:#fff}
+.chip .ic{font-size:18px}
+.answer{display:grid;grid-template-columns:1.3fr .7fr;gap:28px;background:#fff;color:var(--text);border-radius:22px;padding:30px 32px;box-shadow:0 30px 60px -30px rgba(0,0,0,.6)}
+.answer h3{font-size:26px;font-weight:800;margin:6px 0 10px}
+.answer .tag{font:700 12px Inter;letter-spacing:.1em;text-transform:uppercase;color:var(--blue-2)}
+.answer ul{list-style:none;margin-top:14px;display:grid;gap:8px}
+.answer li{display:flex;gap:10px;align-items:flex-start}
+.answer li::before{content:"";flex:none;width:18px;height:18px;margin-top:3px;border-radius:50%;background:var(--ice) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230E7FB8' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center/12px no-repeat}
+.answer .side{border-left:1px solid var(--line);padding-left:28px;display:flex;flex-direction:column;justify-content:center;gap:12px}
+.answer .side .urg{font-weight:700;color:var(--red);font-size:14.5px;display:flex;gap:8px;align-items:center}
+.answer .side .btn{width:100%}
+
+/* services */
+.services{background:var(--bg)}
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.svc{background:#fff;border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow-sm);border:1px solid var(--line);display:flex;flex-direction:column}
+.svc .ph{position:relative;height:210px}
+.svc .ph img{width:100%;height:100%;object-fit:cover}
+.svc .ph .lbl{position:absolute;left:16px;top:16px;background:#fff;color:var(--ink);font:800 12px Inter;letter-spacing:.08em;text-transform:uppercase;padding:7px 11px;border-radius:8px}
+.svc .ph .lbl.new{background:var(--amber)}
+.svc .body{padding:24px 24px 26px;display:flex;flex-direction:column;flex:1}
+.svc h3{font-size:24px;font-weight:800;margin-bottom:8px}
+.svc p{color:var(--muted);font-size:15.5px}
+.svc ul{list-style:none;margin:16px 0 22px;display:grid;gap:7px}
+.svc li a{display:flex;justify-content:space-between;align-items:center;text-decoration:none;font-weight:600;font-size:15px;color:var(--ink);padding:9px 12px;border-radius:10px;background:var(--bg)}
+.svc li a:hover{background:var(--ice);color:var(--blue-2)}
+.svc li a::after{content:"→";color:var(--blue)}
+.svc .more{margin-top:auto;font-weight:700;color:var(--blue-2);text-decoration:none}
+
+/* electric band */
+.elec{background:linear-gradient(120deg,var(--ink) 0,var(--navy) 60%,#1B3C9A 100%);color:#fff;border-radius:28px;padding:56px;display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center;position:relative;overflow:hidden}
+.elec::before{content:"";position:absolute;inset:auto -60px -120px auto;width:380px;height:380px;background:radial-gradient(circle,rgba(242,165,43,.35),transparent 65%)}
+.elec .eyebrow{color:var(--amber)}
+.elec h2{color:#fff;font-size:clamp(28px,3.4vw,40px);font-weight:800;margin:14px 0 14px}
+.elec p{color:#D3DAF7;font-size:17px}
+.elec .row{display:flex;gap:12px;margin-top:26px;flex-wrap:wrap}
+.elec-list{display:grid;grid-template-columns:1fr 1fr;gap:12px;position:relative}
+.elec-list div{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:16px;font-weight:600;font-size:15px;display:flex;gap:10px;align-items:center}
+.elec-list svg{width:22px;height:22px;color:var(--amber);flex:none}
+
+/* savings */
+.save-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.save{border-radius:var(--r);padding:28px 24px;border:1px solid var(--line);background:#fff;display:flex;flex-direction:column;gap:10px;box-shadow:var(--shadow-sm)}
+.save .big{font:900 42px/1 Archivo;color:var(--navy)}
+.save .big small{font-size:18px;font-weight:800}
+.save h3{font-size:19px;font-weight:800}
+.save p{font-size:15px;color:var(--muted)}
+.save a{margin-top:auto;font-weight:700;color:var(--blue-2);text-decoration:none;padding-top:8px}
+.save.hl{background:var(--navy);border-color:var(--navy)}
+.save.hl .big,.save.hl h3{color:#fff}
+.save.hl p{color:#C6CEF5}
+.save.hl a{color:#8FD3F5}
+
+/* reviews */
+.reviews{background:var(--ice)}
+.rev-top{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;margin-bottom:40px;flex-wrap:wrap}
+.rev-top .sec-head{margin-bottom:0}
+.creds{display:flex;gap:12px;flex-wrap:wrap}
+.cred{background:#fff;border-radius:14px;padding:12px 16px;font-weight:700;font-size:14px;color:var(--ink);display:flex;gap:10px;align-items:center;box-shadow:var(--shadow-sm)}
+.cred svg{width:22px;height:22px;color:var(--blue-2)}
+.rev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.rev{background:#fff;border-radius:var(--r);padding:26px;box-shadow:var(--shadow-sm);display:flex;flex-direction:column;gap:12px}
+.rev p{color:var(--ink);font-size:15.5px}
+.rev .who{margin-top:auto;display:flex;align-items:center;gap:12px;font-weight:700;color:var(--ink);font-size:15px}
+.rev .av{width:40px;height:40px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;font:800 15px Archivo}
+.rev .who small{display:block;font-weight:500;color:var(--muted);font-size:13px}
+.rev.feature{grid-column:span 2;background:var(--navy);flex-direction:row;gap:30px;align-items:center}
+.rev.feature p{color:#fff;font:600 21px/1.45 Archivo}
+.rev.feature .who{color:#fff;margin-top:14px}
+.rev.feature .who small{color:#B9C3F0}
+.rev.feature .av{background:var(--blue)}
+.rev.feature img{width:200px;height:240px;object-fit:cover;border-radius:14px;flex:none}
+.rev-cta{text-align:center;margin-top:34px}
+
+/* work */
+.work-grid{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:210px;gap:16px}
+.work-grid figure{position:relative;border-radius:16px;overflow:hidden;background:#ddd}
+.work-grid figure.tall{grid-row:span 2}
+.work-grid figure.wide{grid-column:span 2}
+.work-grid img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.work-grid figure:hover img{transform:scale(1.04)}
+.work-grid figcaption{position:absolute;left:0;right:0;bottom:0;padding:34px 16px 14px;background:linear-gradient(transparent,rgba(10,16,48,.85));color:#fff;font-weight:600;font-size:14.5px}
+.work-grid figcaption small{display:block;font-weight:500;color:#C9D3F6;font-size:12.5px}
+
+/* about */
+.about{background:var(--bg)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.about h2{font-size:clamp(30px,3.8vw,42px);font-weight:800;margin:14px 0 16px}
+.about p{font-size:17px;color:var(--muted);margin-bottom:14px}
+.crew{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 24px}
+.crew span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-weight:600;font-size:14px;color:var(--ink)}
+.crew span b{color:var(--blue-2)}
+.brands{display:flex;gap:10px;flex-wrap:wrap;align-items:center;font-size:14px;color:var(--muted);font-weight:600}
+.brands b{background:#fff;border:1px solid var(--line);color:var(--ink);padding:8px 13px;border-radius:10px;font-weight:700}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:16px}
+.stat{background:#fff;border-radius:16px;padding:20px;border:1px solid var(--line);text-align:center}
+.stat b{display:block;font:900 34px/1 Archivo;color:var(--navy)}
+.stat span{font-size:13.5px;color:var(--muted);font-weight:600}
+.fleet{border-radius:22px;overflow:hidden;box-shadow:var(--shadow);background:#fff}
+.fleet img{width:100%;height:150px;object-fit:cover;object-position:center 55%}
+.fleet .cap{padding:18px 22px;display:flex;justify-content:space-between;gap:12px;align-items:center;font-weight:600;color:var(--ink)}
+.fleet .cap small{color:var(--muted);font-weight:500}
+.about-photos{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}
+.about-photos img{border-radius:16px;height:250px;width:100%;object-fit:cover}
+
+/* area */
+.area-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.area{border:1px solid var(--line);border-radius:var(--r);padding:22px}
+.area h3{font-size:17px;font-weight:800;margin-bottom:12px;display:flex;align-items:center;gap:8px}
+.area h3 svg{width:18px;height:18px;color:var(--red)}
+.area .towns{display:flex;flex-wrap:wrap;gap:7px}
+.area .towns span{font-size:14px;background:var(--bg);border-radius:8px;padding:6px 10px;color:var(--ink);font-weight:500}
+.area-note{margin-top:22px;color:var(--muted);text-align:center}
+
+/* contact */
+.contact{background:linear-gradient(180deg,#fff 0,var(--ice) 100%)}
+.contact-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:28px;align-items:start}
+.form{background:#fff;border-radius:24px;padding:36px;box-shadow:var(--shadow);border:1px solid var(--line)}
+.form h2{font-size:32px;font-weight:800;margin:10px 0 6px}
+.form p.sub{color:var(--muted);margin-bottom:24px}
+.fgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.f{display:flex;flex-direction:column;gap:6px}
+.f.full{grid-column:1/-1}
+.f label{font-weight:600;font-size:14px;color:var(--ink)}
+.f input,.f select,.f textarea{font:500 16px Inter;padding:14px 15px;border:1.5px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);width:100%}
+.f input:focus,.f select:focus,.f textarea:focus{outline:none;border-color:var(--blue);background:#fff;box-shadow:0 0 0 4px rgba(28,154,214,.15)}
+.f textarea{min-height:96px;resize:vertical}
+.seg{display:flex;gap:8px;flex-wrap:wrap}
+.seg label{flex:1;min-width:0;position:relative}
+.seg input{position:absolute;opacity:0;pointer-events:none;width:1px!important;height:1px;left:0;top:0}
+.seg span{display:block;text-align:center;padding:12px;border:1.5px solid var(--line);border-radius:12px;font-weight:600;cursor:pointer;background:var(--bg);font-size:15px}
+.seg input:checked+span{border-color:var(--navy);background:var(--navy);color:#fff}
+.form .btn{width:100%;margin-top:20px;font-size:17px;padding:19px}
+.form .fine{font-size:13px;color:var(--muted);text-align:center;margin-top:12px}
+.sent{display:none;text-align:center;padding:40px 10px}
+.sent .ok{width:64px;height:64px;border-radius:50%;background:#E3F7EC;color:#1E9E5A;display:grid;place-items:center;margin:0 auto 16px;font-size:32px}
+.side-card{background:var(--navy);color:#fff;border-radius:24px;padding:32px}
+.side-card h3{color:#fff;font-size:24px;font-weight:800;margin-bottom:6px}
+.side-card .big-call{display:block;text-decoration:none;font:900 34px/1.1 Archivo;color:#fff;margin:14px 0 6px}
+.side-card .sm{color:#C6CEF5;font-size:15px}
+.info{display:grid;gap:16px;margin:26px 0;padding-top:24px;border-top:1px solid rgba(255,255,255,.15)}
+.info>div{display:flex;gap:14px;align-items:flex-start}
+.info svg{width:22px;height:22px;color:#8FD3F5;flex:none;margin-top:2px}
+.info b{display:block;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#8FD3F5}
+.info{grid-template-columns:minmax(0,1fr)}
+.info div>div{min-width:0}
+.info a{color:#fff;text-decoration:none;overflow-wrap:anywhere}
+.side-card .btn{width:100%}
+.fin-card{margin-top:16px;background:#fff;border-radius:20px;padding:24px;border:1px solid var(--line);display:flex;gap:16px;align-items:center}
+.fin-card .ic{width:50px;height:50px;border-radius:14px;background:var(--ice);display:grid;place-items:center;flex:none;color:var(--blue-2)}
+.fin-card .ic svg{width:26px;height:26px}
+.fin-card b{color:var(--ink);display:block}
+.fin-card span{color:var(--muted);font-size:14.5px}
+.fin-card a{color:var(--blue-2);font-weight:700;text-decoration:none;white-space:nowrap;margin-left:auto}
+
+/* footer */
+footer{background:var(--ink);color:#AEB7D8;padding:64px 0 30px;font-size:15px}
+.f-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:40px}
+footer h4{color:#fff;font-size:15px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:16px}
+footer ul{list-style:none;display:grid;gap:9px}
+footer a{text-decoration:none;color:#AEB7D8}
+footer a:hover{color:#fff}
+.f-logo{background:#fff;border-radius:16px;padding:12px 16px;display:inline-block;margin-bottom:16px}
+.f-logo img{height:64px;width:auto}
+.f-bottom{border-top:1px solid rgba(255,255,255,.1);margin-top:44px;padding-top:24px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:13.5px}
+
+/* mobile bar */
+.mbar{display:none}
+
+@media (max-width:1180px){
+  nav.main{gap:18px} nav.main a{font-size:14.5px}
+  .h-call{display:none}
+}
+@media (max-width:1020px){
+  nav.main{display:none}
+  header.site .wrap{justify-content:space-between}
+  .h-call{display:flex;margin-left:auto}
+  .hero .wrap{grid-template-columns:1fr;gap:40px}
+  .hero-art{height:480px}
+  .svc-grid{grid-template-columns:1fr 1fr}
+  .save-grid{grid-template-columns:1fr 1fr}
+  .elec{grid-template-columns:1fr;padding:40px}
+  .rev-grid{grid-template-columns:1fr 1fr}
+  .rev.feature{grid-column:span 2}
+  .about-grid,.contact-grid{grid-template-columns:1fr}
+  .area-grid{grid-template-columns:1fr 1fr}
+  .f-grid{grid-template-columns:1fr 1fr}
+  .work-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:680px){
+  body{padding-bottom:76px}
+  .wrap{padding:0 18px}
+  .sec{padding:64px 0}
+  .topbar .hide-sm{display:none}
+  .topbar .show-sm{display:inline}
+  .topbar{font-size:13px}
+  header.site .wrap{height:70px}
+  .logo img{height:50px}
+  header.site .btn{display:none}
+  .h-call b{font-size:17px}
+  .h-call small{font-size:10.5px}
+  .hero .wrap{padding-top:28px;padding-bottom:48px}
+  .season{font-size:12.5px}
+  .hero h1{font-size:33px;margin:16px 0 14px}
+  .hero .lede{font-size:17px}
+  .hero-cta{margin:24px 0 22px}
+  .hero-cta .btn{width:100%}
+  .trust{grid-template-columns:1fr 1fr;gap:12px}
+  .trust div{font-size:13.5px}
+  .hero-art{height:360px}
+  .hero-art .p1{width:78%;height:270px}
+  .hero-art .p2{width:50%;height:190px;border-width:5px}
+  .badge-247{width:88px;height:88px;font-size:23px;top:20px;left:2%}
+  .badge-247 small{font-size:9px}
+  .quote-card{width:230px;padding:13px 15px;right:-4px;bottom:0}
+  .quote-card p{font-size:13px}
+  .answer{grid-template-columns:1fr;padding:22px}
+  .answer .side{border-left:0;padding-left:0;border-top:1px solid var(--line);padding-top:18px}
+  .chip{font-size:14.5px;padding:10px 14px}
+  .svc-grid,.save-grid,.rev-grid,.area-grid,.f-grid{grid-template-columns:1fr}
+  .rev.feature{grid-column:auto;flex-direction:column;align-items:flex-start}
+  .rev.feature img{width:100%;height:220px}
+  .rev.feature p{font-size:18px}
+  .elec{padding:30px 22px;border-radius:22px}
+  .elec-list{grid-template-columns:1fr 1fr;gap:8px}
+  .elec-list div{padding:12px;font-size:13.5px}
+  .work-grid{grid-auto-rows:150px;gap:10px}
+  .stats{grid-template-columns:repeat(3,1fr);gap:8px}
+  .stat{padding:14px 8px}
+  .stat b{font-size:26px}
+  .fleet img{height:90px}
+  .about-photos img{height:170px}
+  .form{padding:24px 20px}
+  .fgrid{grid-template-columns:1fr}
+  .seg span{padding:12px 6px;font-size:14px}
+  .fin-card{flex-wrap:wrap}
+  .fin-card>div:nth-child(2){flex:1;min-width:0}
+  .btn{white-space:normal;text-align:center}
+  .contact-grid>*{min-width:0}
+  .fin-card a{margin-left:0}
+  .mbar{display:grid;grid-template-columns:1.25fr 1fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:60;background:#fff;padding:10px 12px calc(10px + env(safe-area-inset-bottom));border-top:1px solid var(--line);box-shadow:0 -10px 30px -12px rgba(13,21,80,.35)}
+  .mbar a{display:flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;font:700 15.5px Inter;border-radius:14px;padding:14px 8px}
+  .mbar a svg{width:19px;height:19px}
+  .mbar .c{background:var(--red);color:#fff}
+  .mbar .q{background:var(--navy);color:#fff}
+}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span class="live"><span class="dot"></span><span>Answering 24/7<span class="hide-sm">, nights, weekends &amp; holidays</span></span></span>
+    <div class="tb-right">
+      <span class="hide-sm">3731 Socastee Blvd, Myrtle Beach</span>
+      <a class="hide-sm" href="tel:8433338166">(843) 333-8166</a>
+      <a class="show-sm" href="tel:8433338166">Tap to call</a>
+    </div>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Quality Air HVAC, Electric &amp; Insulation home"><img src="img/logo.png" alt="Quality Air HVAC, Electric &amp; Insulation"></a>
+    <nav class="main" aria-label="Main">
+      <a href="#services">Heating &amp; Air</a>
+      <a href="#electrical">Electrical<span class="new">NEW</span></a>
+      <a href="#services">Insulation</a>
+      <a href="#savings">Financing</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#area">Service Area</a>
+    </nav>
+    <a class="h-call" href="tel:8433338166"><small>Call 24/7</small><b>(843) 333-8166</b></a>
+    <a class="btn btn-red" href="#quote">Free Estimate</a>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <span class="season"><span>Heating season</span>No heat tonight? We pick up 24/7.</span>
+      <h1>Heating, cooling, electrical &amp; insulation. <em>One local crew.</em></h1>
+      <p class="lede">Family owned and operated, serving homes and businesses from Little River to Pawleys Island for more than 10 years. Free estimates on every job.</p>
+      <div class="hero-cta">
+        <a class="btn btn-red" href="tel:8433338166"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Call (843) 333-8166</a>
+        <a class="btn btn-ghost" href="#quote">Get a free estimate</a>
+      </div>
+      <div class="trust">
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>24/7 emergency service</div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3 6.5 7 .8-5.2 4.8 1.5 6.9L12 17.6 5.7 21l1.5-6.9L2 9.3l7-.8z"/></svg>HomeAdvisor Elite Service</div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg>Financing available</div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12l6 6L21 6"/></svg>Residential &amp; commercial</div>
+      </div>
+    </div>
+    <div class="hero-art">
+      <img class="p1" src="img/job-rooftop-crane.jpg" alt="Quality Air technician setting a new rooftop unit by crane">
+      <img class="p2" src="img/job-heatpump-mini.jpg" alt="New heat pump and mini-split installed beside a home">
+      <div class="badge-247">24/7<small>Emergency<br>service</small></div>
+      <div class="quote-card">
+        <div class="stars">★★★★★</div>
+        <p>“Sal the owner came out after hours! Didn’t charge any type of emergency fee and diagnosed our issue that two other companies could not!”</p>
+        <small>Lex R. · Google review</small>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="picker" aria-labelledby="pick-h">
+  <div class="wrap">
+    <span class="eyebrow">Not sure what you need?</span>
+    <h2 id="pick-h">Tell us what’s going on.</h2>
+    <p class="sub">Tap the closest match and we’ll point you to the right fix.</p>
+    <div class="chips" role="group" aria-label="Common problems">
+      <button class="chip" data-k="heat" aria-pressed="true"><span class="ic">🥶</span>No heat</button>
+      <button class="chip" data-k="ac" aria-pressed="false"><span class="ic">🥵</span>AC isn’t cooling</button>
+      <button class="chip" data-k="leak" aria-pressed="false"><span class="ic">💧</span>Water leaking from a vent or ceiling</button>
+      <button class="chip" data-k="breaker" aria-pressed="false"><span class="ic">⚡</span>Breaker keeps tripping</button>
+      <button class="chip" data-k="ev" aria-pressed="false"><span class="ic">🔌</span>EV charger or generator</button>
+      <button class="chip" data-k="humid" aria-pressed="false"><span class="ic">🏠</span>Humid house or high power bill</button>
+      <button class="chip" data-k="air" aria-pressed="false"><span class="ic">🌬️</span>Allergies &amp; air quality</button>
+    </div>
+    <div class="answer" aria-live="polite">
+      <div>
+        <span class="tag" id="a-tag">Heating repair</span>
+        <h3 id="a-h">Let’s get your heat back on.</h3>
+        <p id="a-p">Heat pumps and furnaces work hardest on cold nights, which is exactly when they quit. Call any time, day or night.</p>
+        <ul id="a-ul"></ul>
+      </div>
+      <div class="side">
+        <span class="urg" id="a-urg">● Open 24/7, including nights</span>
+        <a class="btn btn-red" href="tel:8433338166">Call (843) 333-8166</a>
+        <a class="btn btn-ghost" href="#quote" id="a-q">Request a visit online</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec services" id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">What we do</span>
+      <h2>Three trades. One phone number.</h2>
+      <p>Most comfort problems cross over: a dead AC can be an electrical fault, and a sweaty house can be missing insulation. We handle all of it, so you get one company, one visit and one point of contact.</p>
+    </div>
+    <div class="svc-grid">
+      <article class="svc">
+        <div class="ph"><img src="img/job-commercial-install.jpg" alt="New outdoor units installed at a brick building"><span class="lbl">Heating &amp; Air</span></div>
+        <div class="body">
+          <h3>Heating &amp; Air Conditioning</h3>
+          <p>Repairs, replacements and new construction installs for heat pumps, furnaces, mini-splits and rooftop units.</p>
+          <ul>
+            <li><a href="#quote">HVAC Repairs</a></li>
+            <li><a href="#quote">New System Installations</a></li>
+            <li><a href="#quote">Ductwork Replacement</a></li>
+            <li><a href="#quote">Maintenance Plans</a></li>
+          </ul>
+          <a class="more" href="#quote">Get an HVAC estimate →</a>
+        </div>
+      </article>
+      <article class="svc" id="electrical-card">
+        <div class="ph"><img src="img/job-side-yard.jpg" alt="Outdoor units and electrical disconnects on a home"><span class="lbl new">New · Electrical</span></div>
+        <div class="body">
+          <h3>Electrical Services</h3>
+          <p>The same team you trust for heating and air now handles your electrical work too, big or small.</p>
+          <ul>
+            <li><a href="#quote">Panel Upgrades &amp; Repair</a></li>
+            <li><a href="#quote">EV Charger Installation</a></li>
+            <li><a href="#quote">Generator Installation</a></li>
+            <li><a href="#quote">Wiring, Lighting &amp; Ceiling Fans</a></li>
+          </ul>
+          <a class="more" href="#electrical">See all electrical services →</a>
+        </div>
+      </article>
+      <article class="svc">
+        <div class="ph"><img src="img/job-encapsulation.jpg" alt="Crawl space sealed with a white vapor barrier"><span class="lbl">Insulation</span></div>
+        <div class="body">
+          <h3>Insulation &amp; Air Quality</h3>
+          <p>Seal in the cool air and seal out coastal moisture, then clean up the air you breathe.</p>
+          <ul>
+            <li><a href="#quote">Blow-in Attic Insulation</a></li>
+            <li><a href="#quote">Crawl Space Vapor Barriers</a></li>
+            <li><a href="#quote">ActivePure Air Purification</a></li>
+            <li><a href="#quote">UV Light Air Filtration</a></li>
+          </ul>
+          <a class="more" href="#quote">Get an insulation estimate →</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="electrical" style="padding-top:0;background:var(--bg)">
+  <div class="wrap">
+    <div class="elec">
+      <div>
+        <span class="eyebrow">Now offering electrical</span>
+        <h2>Quality Air is now Quality Air HVAC, Electric &amp; Insulation.</h2>
+        <p>Many AC and heating problems start with an electrical issue, and many electrical upgrades happen when a new system goes in. Because we handle both, the job gets done right the first time.</p>
+        <div class="row">
+          <a class="btn btn-red" href="tel:8433338166">Call an electrician</a>
+          <a class="btn btn-white" href="#quote">Free electrical estimate</a>
+        </div>
+      </div>
+      <div class="elec-list">
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M9 6h6M9 10h6M9 14h6"/></svg>Panel upgrades &amp; repair</div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg>Wiring install &amp; repair</div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="3"/><path d="M10 9v2M14 9v2M12 15v2"/></svg>Outlets &amp; switches</div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>Lighting &amp; outdoor lights</div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="2"/><path d="M12 10c0-4 1-7 4-7s2 5-2 7M14 12c4 0 7 1 7 4s-5 2-7-2M12 14c0 4-1 7-4 7s-2-5 2-7M10 12c-4 0-7-1-7-4s5-2 7 2"/></svg>Ceiling fans</div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="12" height="17" rx="2"/><path d="M15 9h2a2 2 0 0 1 2 2v5a1.5 1.5 0 0 0 3 0V8l-3-3M9 8l-2 4h4l-2 4"/></svg>EV chargers</div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="12" rx="2"/><path d="M6 7V4h12v3M11 10l-2 3h4l-2 3"/></svg>Generators</div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"/></svg>Electrical inspections</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="savings">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Ways to save</span>
+      <h2>A new system shouldn’t wreck your budget.</h2>
+      <p>Free estimates, cash back and monthly payments, so you don’t have to sweat out a Myrtle Beach summer waiting.</p>
+    </div>
+    <div class="save-grid">
+      <div class="save hl">
+        <div class="big">$250 <small>back</small></div>
+        <h3>Cash back on a new system</h3>
+        <p>Buy your HVAC system through us and we’ll give you $250 cash back.</p>
+        <a href="#quote">Get a system quote →</a>
+      </div>
+      <div class="save">
+        <div class="big">1 yr</div>
+        <h3>Discounted maintenance</h3>
+        <p>Every installation comes with a discounted one-year maintenance contract.</p>
+        <a href="#quote">Ask about plans →</a>
+      </div>
+      <div class="save">
+        <div class="big">$0</div>
+        <h3>Free estimates</h3>
+        <p>Know the price before any work starts. No pressure and no upselling things you don’t need.</p>
+        <a href="#quote">Book an estimate →</a>
+      </div>
+      <div class="save">
+        <div class="big">Monthly</div>
+        <h3>Financing with Synchrony</h3>
+        <p>Options for all budgets and credit types. Apply online or with your technician.</p>
+        <a href="https://www.mysynchrony.com/mmc/M9221310400" target="_blank" rel="noopener">See if you qualify →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec reviews" id="reviews">
+  <div class="wrap">
+    <div class="rev-top">
+      <div class="sec-head">
+        <span class="eyebrow">Reviews</span>
+        <h2>Neighbors keep calling us back.</h2>
+        <p>Real reviews from Grand Strand homeowners, by name.</p>
+      </div>
+      <div class="creds">
+        <div class="cred"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3 6.5 7 .8-5.2 4.8 1.5 6.9L12 17.6 5.7 21l1.5-6.9L2 9.3l7-.8z"/></svg>HomeAdvisor Elite Service</div>
+        <div class="cred"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>Screened &amp; Approved</div>
+      </div>
+    </div>
+    <div class="rev-grid">
+      <article class="rev feature">
+        <img src="img/job-air-handler.jpg" alt="Air handler serviced by Quality Air">
+        <div>
+          <div class="stars">★★★★★</div>
+          <p>“The technician called to let us know that he was on his way to our home, which helped immensely. He explained everything in a way we could understand. We have used this company before and will continue, as we have found them to be the best here!”</p>
+          <div class="who"><span class="av">K</span><div>KRS Bluntly<small>Google review</small></div></div>
+        </div>
+      </article>
+      <article class="rev">
+        <div class="stars">★★★★★</div>
+        <p>“Fantastic job from start to finish. My HVAC was leaking condensation through the ceiling. They completely replaced the HVAC ductwork in the attic. Logan was great!!”</p>
+        <div class="who"><span class="av">D</span><div>David W.<small>Ductwork replacement</small></div></div>
+      </article>
+      <article class="rev">
+        <div class="stars">★★★★★</div>
+        <p>“The service technician (Duncan) could not have been more pleasant, courteous and very professional. We will continue to use them for annual maintenance. Highly recommend this company.”</p>
+        <div class="who"><span class="av">G</span><div>Grant Hayes<small>AC service call</small></div></div>
+      </article>
+      <article class="rev">
+        <div class="stars">★★★★★</div>
+        <p>“Excellent service, polite, courteous, helpful, on time every time, and a true professional experience. I will highly recommend this company to anyone with any HVAC needs.”</p>
+        <div class="who"><span class="av">B</span><div>Brian Johnson<small>Google review</small></div></div>
+      </article>
+      <article class="rev">
+        <div class="stars">★★★★★</div>
+        <p>“Quality showed up and diagnosed the problem. When the part was in they came at the time posted and finished in a timely manner. Joe &amp; Mike were professional and courteous.”</p>
+        <div class="who"><span class="av">D</span><div>davem40<small>AC repair</small></div></div>
+      </article>
+    </div>
+    <div class="rev-cta"><a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Quality+Air+HVAC+Electric+Insulation+3731+Socastee+Blvd+Myrtle+Beach" target="_blank" rel="noopener">Read more reviews on Google</a></div>
+  </div>
+</section>
+
+<section class="sec" id="work">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Recent work</span>
+      <h2>Real jobs, real Grand Strand homes.</h2>
+      <p>Photos from our own jobs, not stock pictures.</p>
+    </div>
+    <div class="work-grid">
+      <figure class="tall"><img src="img/job-rooftop-crane.jpg" alt="Rooftop unit set by crane"><figcaption>Rooftop unit set by crane<small>Commercial install</small></figcaption></figure>
+      <figure class="wide"><img src="img/job-commercial-install.jpg" alt="Three outdoor units at a brick building"><figcaption>Multi-system changeout<small>Commercial</small></figcaption></figure>
+      <figure class="tall"><img src="img/job-closet-air-handler.jpg" alt="New air handler in a closet"><figcaption>New air handler<small>Residential</small></figcaption></figure>
+      <figure><img src="img/job-mini-split.jpg" alt="Ductless mini-split condenser on a pad"><figcaption>Ductless mini-split<small>Residential</small></figcaption></figure>
+      <figure><img src="img/job-attic-ductwork.jpg" alt="Air handler and insulation in an attic"><figcaption>Attic air handler &amp; insulation<small>Residential</small></figcaption></figure>
+      <figure class="wide"><img src="img/job-encapsulation.jpg" alt="Sealed crawl space with vapor barrier"><figcaption>Crawl space encapsulation<small>Vapor barrier</small></figcaption></figure>
+      <figure class="wide"><img src="img/job-old-ductwork.jpg" alt="Old ductwork removed from a home" style="object-position:center 60%"><figcaption>Tear-out of failing ductwork<small>Full duct replacement</small></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="sec about" id="about">
+  <div class="wrap about-grid">
+    <div>
+      <span class="eyebrow">Family owned &amp; operated</span>
+      <h2>Local people who answer the phone.</h2>
+      <p>Owner Sal Pinto runs Quality Air on a simple promise: show up, explain the problem in plain English, and never sell you something you don’t need. More than ten years later, our customers keep coming back, and they send their neighbors.</p>
+      <p>Customers mention our crew by name:</p>
+      <div class="crew"><span><b>Sal</b> · Owner</span><span><b>Duncan</b></span><span><b>Logan</b></span><span><b>Joe</b></span><span><b>Mike</b></span></div>
+      <div class="brands">We install: <b>Ruud Pro Partner</b><b>Samsung HVAC</b><b>KeepRite</b></div>
+      <div class="stats">
+        <div class="stat"><b>10+</b><span>years on the Grand Strand</span></div>
+        <div class="stat"><b>24/7</b><span>emergency service</span></div>
+        <div class="stat"><b>25+</b><span>communities served</span></div>
+      </div>
+    </div>
+    <div>
+      <div class="fleet">
+        <img src="img/fleet.jpg" alt="The Quality Air fleet of service trucks and vans">
+        <div class="cap"><span>The Quality Air fleet</span><small>Based at 3731 Socastee Blvd</small></div>
+      </div>
+      <div class="about-photos">
+        <img src="img/job-crawlspace-unit.jpg" alt="Unit installed in a crawl space">
+        <img src="img/job-heatpump-mini.jpg" alt="Heat pump and mini-split install" style="object-position:center 70%">
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="area">
+  <div class="wrap">
+    <div class="sec-head center">
+      <span class="eyebrow">Service area</span>
+      <h2>From Little River to Pawleys Island.</h2>
+      <p>If you’re on the Grand Strand or nearby in Horry County, we’re probably already in your neighborhood this week.</p>
+    </div>
+    <div class="area-grid">
+      <div class="area"><h3><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>North Strand</h3><div class="towns"><span>North Myrtle Beach</span><span>Little River</span><span>Cherry Grove</span><span>Ocean Drive</span><span>Atlantic Beach</span><span>Briarcliffe Acres</span><span>Longs</span></div></div>
+      <div class="area"><h3><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Myrtle Beach</h3><div class="towns"><span>Downtown</span><span>Carolina Forest</span><span>Socastee</span><span>Market Common</span><span>Grande Dunes</span><span>Pine Lakes</span><span>Myrtlewood</span><span>Withers Preserve</span><span>Deerfield</span><span>Forestbrook</span></div></div>
+      <div class="area"><h3><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>South Strand</h3><div class="towns"><span>Surfside Beach</span><span>Garden City</span><span>Murrells Inlet</span><span>Litchfield Beach</span><span>Pawleys Island</span></div></div>
+      <div class="area"><h3><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Inland</h3><div class="towns"><span>Conway</span><span>Aynor</span><span>Loris</span></div></div>
+    </div>
+    <p class="area-note">Don’t see your town? Call <a href="tel:8433338166"><b>(843) 333-8166</b></a> and ask.</p>
+  </div>
+</section>
+
+<section class="sec contact" id="quote">
+  <div class="wrap contact-grid">
+    <div class="form">
+      <form id="qform" novalidate>
+        <span class="eyebrow">Free estimate</span>
+        <h2>Tell us about the job.</h2>
+        <p class="sub">We’ll call you back to set up a time. For emergencies, call us now instead.</p>
+        <div class="fgrid">
+          <div class="f full"><label>What do you need help with?</label>
+            <div class="seg">
+              <label><input type="radio" name="svc" value="hvac" checked><span>Heating &amp; Air</span></label>
+              <label><input type="radio" name="svc" value="elec"><span>Electrical</span></label>
+              <label><input type="radio" name="svc" value="ins"><span>Insulation</span></label>
+            </div>
+          </div>
+          <div class="f"><label for="n">Name</label><input id="n" autocomplete="name" placeholder="Your name"></div>
+          <div class="f"><label for="ph">Phone</label><input id="ph" type="tel" autocomplete="tel" placeholder="(843) 555-0123"></div>
+          <div class="f"><label for="z">ZIP code</label><input id="z" inputmode="numeric" placeholder="29588"></div>
+          <div class="f"><label for="w">How soon?</label>
+            <select id="w"><option>As soon as possible</option><option>This week</option><option>Just getting prices</option></select></div>
+          <div class="f full"><label for="m">What’s going on? <span style="color:var(--muted);font-weight:500">(optional)</span></label><textarea id="m" placeholder="e.g. Upstairs unit is blowing warm air and making a clicking noise."></textarea></div>
+        </div>
+        <button class="btn btn-red" type="submit">Request my free estimate</button>
+        <p class="fine">Prefer to talk? Call <a href="tel:8433338166">(843) 333-8166</a>, 24 hours a day.</p>
+      </form>
+      <div class="sent" id="sent">
+        <div class="ok">✓</div>
+        <h2 style="font-size:28px">Thanks, we’ve got it.</h2>
+        <p class="sub" style="margin-top:8px">(Demo only: in the real site this would go straight to the office.)</p>
+      </div>
+    </div>
+    <div>
+      <div class="side-card">
+        <h3>Need help right now?</h3>
+        <p class="sm">Call any time, day or night. We’re open 24/7, including weekends and holidays.</p>
+        <a class="big-call" href="tel:8433338166">(843) 333-8166</a>
+        <div class="info">
+          <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-7.5 7-13a7 7 0 0 0-14 0c0 5.5 7 13 7 13z"/><circle cx="12" cy="9" r="2.5"/></svg><div><b>Shop</b><a href="https://www.google.com/maps/dir/?api=1&amp;destination=3731+Socastee+Blvd+Myrtle+Beach+SC+29588" target="_blank" rel="noopener">3731 Socastee Blvd<br>Myrtle Beach, SC 29588</a></div></div>
+          <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div><b>Hours</b>Open 24 hours, 7 days a week</div></div>
+          <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 7l-10 6L2 7"/></svg><div><b>Email</b><a href="mailto:qualityairinsulation@gmail.com">qualityairinsulation@gmail.com</a></div></div>
+        </div>
+        <a class="btn btn-red" href="tel:8433338166">Call now</a>
+      </div>
+      <div class="fin-card">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20M6 15h4"/></svg></div>
+        <div><b>Financing through Synchrony</b><span>Options for all credit types.</span></div>
+        <a href="https://www.mysynchrony.com/mmc/M9221310400" target="_blank" rel="noopener">Apply →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="f-grid">
+      <div>
+        <div class="f-logo"><img src="img/logo.png" alt="Quality Air HVAC, Electric &amp; Insulation"></div>
+        <p>Heating, air, electrical and insulation for homes and businesses across Myrtle Beach and the Grand Strand. Family owned and operated.</p>
+      </div>
+      <div><h4>Heating &amp; Air</h4><ul><li><a href="#quote">HVAC Repairs</a></li><li><a href="#quote">Installations</a></li><li><a href="#quote">Ductwork</a></li><li><a href="#savings">Maintenance Plans</a></li></ul></div>
+      <div><h4>Electrical &amp; Insulation</h4><ul><li><a href="#electrical">Panel Upgrades</a></li><li><a href="#electrical">EV Chargers</a></li><li><a href="#electrical">Generators</a></li><li><a href="#services">Insulation &amp; Vapor Barriers</a></li></ul></div>
+      <div><h4>Contact</h4><ul><li><a href="tel:8433338166">(843) 333-8166</a></li><li><a href="mailto:qualityairinsulation@gmail.com">Email us</a></li><li><a href="https://www.facebook.com/Qualityairinsulation" target="_blank" rel="noopener">Facebook</a></li><li>Open 24/7</li></ul></div>
+    </div>
+    <div class="f-bottom"><span>© 2026 Quality Air HVAC, Electric &amp; Insulation · 3731 Socastee Blvd, Myrtle Beach, SC 29588</span><span>Website redesign concept</span></div>
+  </div>
+</footer>
+
+<div class="mbar">
+  <a class="c" href="tel:8433338166"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Call 24/7</a>
+  <a class="q" href="#quote">Free estimate</a>
+</div>
+
+<script>
+const A={
+  heat:{tag:'Heating repair',h:'Let’s get your heat back on.',p:'Heat pumps and furnaces work hardest on cold nights, which is exactly when they quit. Call any time, day or night.',li:['Heat pump, furnace and air handler repair','Honest repair-or-replace advice','Heater tune-ups to prevent the next breakdown'],urg:'● Open 24/7, including nights',svc:'hvac'},
+  ac:{tag:'AC repair',h:'Warm air when it should be cold?',p:'Often it’s a capacitor, a refrigerant leak or a frozen coil. We find the cause and explain what failed and why.',li:['Clear explanation before any work','Repairs on all major brands','$250 cash back if replacing makes more sense'],urg:'● 24/7 emergency service',svc:'hvac'},
+  leak:{tag:'Ductwork & drains',h:'Water where it shouldn’t be?',p:'Condensation leaks usually mean a clogged drain line or sweating, failing ductwork in the attic. Catch it before it ruins a ceiling.',li:['Drain line clearing and safety switches','Full attic ductwork replacement','Re-insulating ducts to stop sweating'],urg:'● Leaks get worse fast. Call today.',svc:'hvac'},
+  breaker:{tag:'Electrical',h:'A breaker that won’t stay on is a warning.',p:'It can be an overloaded circuit, a failing breaker or a problem with the HVAC unit itself. Because we do both trades, we can trace it either way.',li:['Panel repair and upgrades','Circuit and wiring repair','HVAC electrical diagnostics'],urg:'● Smell burning? Call right away.',svc:'elec'},
+  ev:{tag:'Electrical',h:'Charge at home. Keep the lights on in a storm.',p:'We install Level 2 EV chargers and standby generators, including any panel upgrade they need, all under one estimate.',li:['EV charger installation','Whole-home and standby generators','Panel upgrades to handle the load'],urg:'● Free estimate, no obligation',svc:'elec'},
+  humid:{tag:'Insulation & vapor barriers',h:'Sticky house, high power bill?',p:'Coastal humidity creeps in from the crawl space and cool air leaks out through the attic. Sealing both makes the AC’s job much easier.',li:['Blow-in attic insulation','Crawl space vapor barriers and encapsulation','Helps stop mold and mildew'],urg:'● Free estimate, no obligation',svc:'ins'},
+  air:{tag:'Indoor air quality',h:'Breathe cleaner air at home.',p:'Filters only catch what passes through them. ActivePure technology works on the air in the room, right through your existing HVAC system.',li:['Air Scrubber by ActivePure for your ductwork','Aerus Pure & Clean room purifiers','UV light air filtration'],urg:'● Ask about it during any visit',svc:'ins'}
+};
+const chips=document.querySelectorAll('.chip');
+function show(k){const a=A[k];
+  chips.forEach(c=>c.setAttribute('aria-pressed',c.dataset.k===k));
+  document.getElementById('a-tag').textContent=a.tag;document.getElementById('a-h').textContent=a.h;
+  document.getElementById('a-p').textContent=a.p;document.getElementById('a-urg').textContent=a.urg;
+  document.getElementById('a-ul').innerHTML=a.li.map(x=>'<li>'+x+'</li>').join('');
+  document.getElementById('a-q').dataset.svc=a.svc;}
+chips.forEach(c=>c.addEventListener('click',()=>show(c.dataset.k)));
+document.getElementById('a-q').addEventListener('click',e=>{const v=e.currentTarget.dataset.svc;const r=document.querySelector('input[name=svc][value='+v+']');if(r)r.checked=true;});
+show('heat');
+document.getElementById('qform').addEventListener('submit',e=>{e.preventDefault();e.target.style.display='none';document.getElementById('sent').style.display='block';});
+</script>
+</body>
+</html>
